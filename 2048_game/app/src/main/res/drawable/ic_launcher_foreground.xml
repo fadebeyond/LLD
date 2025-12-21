@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="10.8"
+        android:translateY="10.8">
+        <!-- Background rounded square -->
+        <path
+            android:fillColor="#BBADA0"
+            android:pathData="M20,20 L88,20 A8,8 0 0,1 96,28 L96,80 A8,8 0 0,1 88,88 L20,88 A8,8 0 0,1 12,80 L12,28 A8,8 0 0,1 20,20 Z" />
+        
+        <!-- Grid tiles -->
+        <!-- Top-left tile -->
+        <path
+            android:fillColor="#EEE4DA"
+            android:pathData="M20,24 L42,24 A4,4 0 0,1 46,28 L46,42 A4,4 0 0,1 42,46 L20,46 A4,4 0 0,1 16,42 L16,28 A4,4 0 0,1 20,24 Z" />
+        
+        <!-- Top-right tile -->
+        <path
+            android:fillColor="#EDC22E"
+            android:pathData="M50,24 L72,24 A4,4 0 0,1 76,28 L76,42 A4,4 0 0,1 72,46 L50,46 A4,4 0 0,1 46,42 L46,28 A4,4 0 0,1 50,24 Z" />
+        
+        <!-- Bottom-left tile -->
+        <path
+            android:fillColor="#F2B179"
+            android:pathData="M20,50 L42,50 A4,4 0 0,1 46,54 L46,68 A4,4 0 0,1 42,72 L20,72 A4,4 0 0,1 16,68 L16,54 A4,4 0 0,1 20,50 Z" />
+        
+        <!-- Bottom-right tile (main 2048 tile) -->
+        <path
+            android:fillColor="#EDC22E"
+            android:pathData="M50,50 L72,50 A4,4 0 0,1 76,54 L76,68 A4,4 0 0,1 72,72 L50,72 A4,4 0 0,1 46,68 L46,54 A4,4 0 0,1 50,50 Z" />
+        
+        <!-- "2048" text -->
+        <path
+            android:fillColor="#776E65"
+            android:pathData="M30,35 L32,35 L32,37 L28,37 L28,33 L30,33 Z M50,35 L54,35 L54,39 L50,39 Z M62,33 L66,33 L66,37 L62,37 L62,35 L64,35 Z M30,61 L32,61 L32,63 L28,63 L28,59 L30,59 Z M50,61 L54,61 L54,65 L50,65 Z M62,59 L66,59 L66,63 L62,63 L62,61 L64,61 Z" />
+    </group>
+</vector>
